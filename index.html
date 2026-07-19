@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Navella Enterprises office procurement product catalogue" />
+    <title>Navella Enterprises | Office Products on GeM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="admin.css" />
+    <link rel="stylesheet" href="admin-images.css" />
+    <link rel="stylesheet" href="multi-category.css" />
+    <link rel="stylesheet" href="category-directory.css" />
+    <link rel="stylesheet" href="hover-menu.css" />
+    <link rel="stylesheet" href="hover-menu-fix.css" />
+    <link rel="stylesheet" href="category-manager.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalogue">Skip to products</a>
+    <div class="notice-bar">For government, institutional &amp; office procurement &nbsp;•&nbsp; Purchases are completed securely on the official GeM portal.</div>
+
+    <header class="site-header">
+      <div class="header-main page-width">
+        <a class="brand" href="#home" aria-label="Navella Enterprises home"><span class="brand-mark">N</span><span>NAVELLA<small>ENTERPRISES</small></span></a>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu" aria-expanded="false">☰</button>
+        <label class="header-search" for="globalSearch"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search pens, printers, almirahs and more" autocomplete="off" /><button type="button" id="searchButton">Search</button></label>
+        <a class="header-contact" href="#enquiry"><span>Need help?</span><strong>Request a call ↗</strong></a>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <div class="page-width"><div class="all-products-nav" id="allProductsNav"><a href="#all-products" aria-haspopup="true" aria-expanded="false" id="allProductsLink">☰ All products</a><div class="all-products-mega" id="allProductsMega"><div class="mega-menu-title">Popular Product Categories</div><div class="mega-menu-grid" id="navCategoryDirectory"></div></div></div><a href="#catalogue" data-category-link="Stationery">Stationery</a><a href="#catalogue" data-category-link="Steel Almirahs">Steel Almirahs</a><a href="#catalogue" data-category-link="Printers">Printers</a><a href="#catalogue" data-category-link="Air Conditioners">Office appliances</a><a href="#about">About Navella</a><button class="admin-nav" id="adminOpen">Admin login</button></div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="page-width hero-grid">
+          <div class="hero-copy"><p class="eyebrow">OFFICE PROCUREMENT, SIMPLIFIED</p><h1>Everything your<br /><em>workplace</em> needs.</h1><p>Discover office essentials from Navella Enterprises. Explore specifications, compare products, and continue to the relevant listing on GeM to purchase.</p><div class="hero-actions"><a class="button primary" href="#catalogue">Explore products <span>→</span></a><a class="button quiet" href="#how-it-works">How it works</a></div><div class="hero-points"><span>✓ Product specifications</span><span>✓ GeM-only purchase links</span></div></div>
+          <div class="hero-visual" aria-hidden="true"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-card hero-card-top">✦ <span>Reliable office<br />supplies</span></div><div class="hero-objects"><div class="object cabinet">▥</div><div class="object paper">▤</div><div class="object printer">▰</div></div><div class="hero-card hero-card-bottom"><b>7+</b><span>Product<br />categories</span></div></div>
+        </div>
+      </section>
+
+      <section class="category-section page-width" aria-labelledby="categoryTitle"><div class="section-head"><div><p class="eyebrow">BROWSE BY CATEGORY</p><h2 id="categoryTitle">Office essentials, all in one place.</h2></div><a href="#catalogue" class="text-link">View all products →</a></div><div class="category-grid" id="categoryGrid"></div></section>
+
+      <section class="all-products-directory" id="all-products"><div class="page-width"><div class="directory-heading"><p class="eyebrow">EXPLORE OUR RANGE</p><h2>Popular Product Categories</h2></div><div class="directory-grid" id="categoryDirectory"></div></div></section>
+
+      <section class="benefit-strip"><div class="page-width"><div><i>◈</i><span><b>Clear specifications</b>Compare product details before you buy</span></div><div><i>↗</i><span><b>Official GeM purchase</b>Every purchase link opens GeM in a new tab</span></div><div><i>☎</i><span><b>Support for larger needs</b>Request a callback for products over ₹50,000</span></div></div></section>
+
+      <section class="catalogue page-width" id="catalogue" aria-labelledby="catalogueTitle"><div class="catalogue-heading"><div><p class="eyebrow">PRODUCT CATALOGUE</p><h2 id="catalogueTitle">Find the right product.</h2><p id="resultSummary" class="result-summary"></p></div><button class="filter-toggle" id="filterToggle">Filters <span>☷</span></button></div><div class="catalogue-layout"><aside class="filters" id="filters"><div class="filter-title"><b>Filter products</b><button id="clearFilters">Clear all</button></div><div class="filter-block"><h3>Category</h3><div id="categoryFilters"></div></div><div class="filter-block" id="subcategoryFilterBlock"><h3>Subcategory</h3><div id="subcategoryFilters"></div></div><div class="filter-block"><h3>Price range</h3><label><input type="radio" name="price" value="all" checked /> All prices</label><label><input type="radio" name="price" value="under-5000" /> Under ₹5,000</label><label><input type="radio" name="price" value="5000-50000" /> ₹5,000 – ₹50,000</label><label><input type="radio" name="price" value="over-50000" /> Above ₹50,000</label></div><div class="filter-block"><h3>Procurement route</h3><label><input type="checkbox" id="enquiryOnly" /> Callback available</label></div></aside><div class="product-area"><div class="product-toolbar"><span id="mobileFilterStatus"></span><label>Sort by <select id="sortSelect"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A–Z</option></select></label></div><div class="product-grid" id="productGrid"></div><div class="no-results" id="noResults" hidden><div>⌕</div><h3>No products match those filters.</h3><p>Try a different search or clear the filters.</p><button class="button dark" id="emptyClear">Clear filters</button></div></div></div></section>
+
+      <section class="how-it-works" id="how-it-works"><div class="page-width"><p class="eyebrow">SIMPLE PROCUREMENT JOURNEY</p><h2>Browse here. Purchase on GeM.</h2><div class="steps"><article><span>01</span><h3>Discover</h3><p>Search, browse categories and compare essential product information.</p></article><article><span>02</span><h3>Review</h3><p>Open the product view for specifications, intended use and listed price.</p></article><article><span>03</span><h3>Buy on GeM</h3><p>Use the product-specific button to continue to the official GeM listing.</p></article></div></div></section>
+
+      <section class="enquiry-section" id="enquiry"><div class="page-width enquiry-grid"><div><p class="eyebrow">TALK TO OUR TEAM</p><h2>Planning a larger procurement?</h2><p>For products above ₹50,000, send your requirement and the Navella team can contact you. This is an enquiry only; purchases remain on GeM.</p><div class="placeholder-contact"><span>☎</span><div><b>Phone: [7805924968]</b><small>Replace this placeholder before publishing</small></div></div></div><form id="enquiryForm"><div class="form-row"><label>Full name<input required name="name" placeholder="Your name" /></label><label>Mobile number<input required name="phone" inputmode="tel" placeholder="Your mobile number" /></label></div><div class="form-row"><label>Organisation / department<input required name="organisation" placeholder="Organisation name" /></label><label>Product required<input id="enquiryProduct" name="product" placeholder="Product name" /></label></div><label>Your requirement<textarea name="requirement" rows="3" placeholder="Quantity, configuration or any other details"></textarea></label><button class="button primary" type="submit">Request a callback →</button><p class="form-note">Demo form: connect it to your email, CRM or website backend before publishing.</p><p class="form-success" id="formSuccess" hidden>Thank you — your callback request has been noted in this demo.</p></form></div></section>
+    </main>
+
+    <footer id="about"><div class="page-width footer-grid"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NAVELLA<small>ENTERPRISES</small></span></a><p>Office products catalogue for government, institutional and workplace procurement.</p></div><div><h3>Explore</h3><a href="#catalogue">All products</a><a href="#catalogue" data-category-link="Stationery">Stationery</a><a href="#catalogue" data-category-link="Printers">Printers</a></div><div><h3>Important</h3><p>Product prices and specifications are editable catalogue information. Confirm the final listing and terms on GeM.</p></div><div><h3>Contact</h3><p>[7805924968]</p><p>[thenavella@gmail.com]</p></div></div><div class="copyright">© <span id="year"></span> Navella Enterprises. All rights reserved. &nbsp;|&nbsp; Transactions are completed on the official Government e-Marketplace (GeM).</div></footer>
+
+    <dialog class="product-dialog" id="productDialog"><button class="dialog-close" id="dialogClose" aria-label="Close product details">×</button><div id="dialogContent"></div></dialog>
+    <dialog class="admin-dialog" id="adminDialog">
+      <button class="dialog-close" id="adminClose" aria-label="Close admin area">×</button>
+      <section class="admin-auth" id="adminAuth">
+        <p class="eyebrow">NAVELLA ENTERPRISES</p><h2>Manage your catalogue</h2><p id="adminIntro">Sign in to add and update products shown on this website.</p>
+        <form id="adminLoginForm"><label>Admin password<input id="adminPassword" type="password" required minlength="8" placeholder="Enter your admin password" autocomplete="current-password" /></label><button class="button primary" id="adminLoginButton" type="submit">Sign in →</button><p class="form-note">This standalone demo saves the password and catalogue only in this browser. Use a secure server-based login before publishing publicly.</p><p class="admin-error" id="adminError" hidden></p></form>
+      </section>
+      <section class="admin-panel" id="adminPanel" hidden>
+        <div class="admin-heading"><div><p class="eyebrow">ADMIN AREA</p><h2>Your product catalogue</h2><p>Add products here and they will appear in the catalogue immediately.</p></div><button class="text-button" id="adminSignOut">Sign out</button></div>
+        <div class="admin-layout"><form id="productForm" class="product-form"><h3 id="productFormTitle">Add a product</h3><input id="editingProductId" type="hidden" /><label>Product name<input id="adminProductName" required placeholder="e.g. Executive Office Chair" /></label><div class="form-row"><label>Categories <small>Select one or more</small><div class="admin-category-choices" id="adminProductCategories"></div><span class="new-category"><input id="newCategoryName" placeholder="New category" /><button id="addCategory" type="button">Add</button></span></label><label>Price (₹)<input id="adminProductPrice" required type="number" min="0" step="1" placeholder="0" /></label></div><label>Subcategories <small>Optional — select all that apply</small><div class="admin-category-choices" id="adminProductSubcategories"></div><span class="new-category"><select id="newSubcategoryParent" aria-label="Parent category"></select><input id="newSubcategoryName" placeholder="New subcategory" /><button id="addSubcategory" type="button">Add</button></span></label><label>Product images <small>Upload 1–5 photos. New uploads replace the current photos while editing.</small><input id="adminProductImages" type="file" accept="image/*" multiple /></label><div class="image-preview-list" id="imagePreviewList" aria-live="polite"></div><label>Fallback illustration style<select id="adminProductImage" required></select></label><label>Specifications <small>One point per line</small><textarea id="adminProductSpecs" required rows="4" placeholder="Key product feature&#10;Another specification"></textarea></label><label>Exact GeM product URL<input id="adminProductGemLink" type="url" required placeholder="https://gem.gov.in/..." /></label><div class="admin-form-actions"><button class="button primary" type="submit">Save product</button><button class="button quiet" type="button" id="cancelEdit" hidden>Cancel edit</button></div></form><div class="admin-list-wrap"><div class="admin-list-title"><h3>Listed products</h3><span id="adminProductCount"></span></div><div class="admin-list" id="adminProductList"></div><div class="category-manager"><div class="admin-list-title"><h3>Manage categories</h3><span>Delete categories or subcategories</span></div><div id="adminCategoryManager"></div></div><button class="restore-button" id="restoreProducts" type="button">Restore starter catalogue</button></div></div>
+      </section>
+    </dialog>
+    <script src="product-data.js"></script><script src="app.js"></script>
+  </body>
+</html>
